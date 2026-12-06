@@ -1,0 +1,10 @@
+REGISTER|1|Iqra|false
+CANCEL|1
+
+ADD_HALL|4|5|2
+DELETE_HALL|4
+REGISTER|2|Alisha Khan|true
+REGISTER|3|Fahad Raza|true
+REGISTER|6|Afsheen Alam|true
+REGISTER|12|Aqsa Ali|true
+CANCEL|6
